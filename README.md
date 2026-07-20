@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="PhysioCare Banner" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV2ywO_g0PX6m48Ck3bpl_4MJj8Y0181FIIPf6k9CQ5w&s=10" />
+<img width="1200" height="475" alt="PhysioCare Banner" src="https://i.pinimg.com/736x/56/d4/50/56d450e7676d2d899fb848318dd91c4c.jpg" />
 </div>
 
 # PhysioCare – Physiotherapy Clinic Web Application
